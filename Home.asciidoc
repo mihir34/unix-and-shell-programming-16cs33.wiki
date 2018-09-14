@@ -1,0 +1,47 @@
+USN-2GI17CS074![](ip-6.jpj)
+
+'4':Prints information related to IPV4 only
+IPV4:-Internet Protocol version 4 (IPv4) is the fourth version of the Internet Protocol (IP). It is one of the core protocols of standards-based internet working methods in the Internet, and was the first version deployed for production in the ARPANET in 1983.
+
+Example:
+$ip -4 a
+ 1: lo: <LOOPBACK, UP, LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group defaul t qlen 1
+inet 127.0.0.1/8 scope host lo
+valid lft forever preferred lft forever 2: ens160: <BROADCAST, MULTICAST, UP, LOWER_UP> mtu 1500 qdisc pfifo fast state UP group default qlen 1000
+inet 128.230.146.153/24 brd 128.230.146.255 scope global ens160,valid lft forever preferred_lft forever
+
+Here is another example for all the Ethernet interfaces
+ip -4 addr flush label "eth*"
+### only show  TCP/IP IPV4 ##
+ip -4 a
+
+'6':-Similarly with this options you can print information related to IPV6 only
+IPV6:-IPV6 is the 6th version to the protocol and succesor to IPV4.The main difference is that 
+it utilizes 128 bit addresses.IPV4 uses 32 bit for internet addresses.
+### only show TCP/IP IPV6
+ip -6 a
+
+Example:
+$ ip -6 a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 state UNKNOWN qlen 1
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+2: ens160: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP qlen 1000
+    inet6 fe80::250:56ff:febc:1e6d/64 scope link
+       valid_lft forever preferred_lft forever
+
+'B':-shortcut for family bridge.
+Family bridge is used when you want a port that has more than one logical unit, each with the same or different encapsulations. Bridge domains are associated with GRE interface with the corresponding BD VLAN.
+
+'D':-shortcut for family decnet.
+DECnet is a suite of network protocols created by Digital Equipment Corporation. Originally released in 1975 in order to connect two PDP-11 minicomputers, it evolved into one of the first peer-to-peer network architectures, thus transforming DEC into a networking powerhouse in the 1980s. Initially built with three layers, it later (1982) evolved into a seven-layer OSI-compliant networking protocol.
+
+'I':-shortcut for family ipx.
+Internetwork Packet Exchange (IPX) is the network layer protocol in the IPX/SPX protocol suite. IPX is derived from Xerox Network Systems' IDP. It may act as a transport layer protocol as well.
+
+The IPX/SPX protocol suite was very popular through the late 1980s into the mid-1990s because it was used by the Novell NetWare network operating system. Because of Novell NetWare popularity the IPX became a prominent internetworking protocol.
+
+A big advantage of IPX was a small memory footprint of the IPX driver, which was vital for DOS and Windows up to the version Windows 95 because of limited size of the conventional memory. Another IPX advantage is an easy configuration of the client computers. However, IPX does not scale well for large networks such as the Internet,[1] and as such, IPX usage decreased as the boom of the Internet made TCP/IP nearly universal. Computers and networks can run multiple network protocols, so almost all IPX sites will be running TCP/IP as well to allow for Internet connectivity.[2] It is also possible to run later Novell products without IPX, with the beginning of full support for both IPX and TCP/IP by NetWare version 5[3] in late 1998.
+
+[](unix.jpj)
+
